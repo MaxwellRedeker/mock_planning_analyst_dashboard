@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+venv/
+.venv/
+env/
+ENV/
+*/venv/
+*/.venv/
+
+# Local secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dash / runtime
+*.log
+logs/
+outputs/
+data/
